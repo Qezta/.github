@@ -1,5 +1,5 @@
 ## Reusable workflow any Qezta repository can call:
-##   jobs.check.uses: Qezta/.github/.github/workflows/nix-check.yml@main
+##   jobs.check.uses: Qezta/.github/.github/workflows/nix-check.yml@<commit SHA on main>
 ## Actions are pinned by commit SHA in infra-nixCfg's lib/gha-pins.nix.
 {ghaPins, ...}: {
   flake.actions-nix.workflows.".github/workflows/nix-check.yml" = {
