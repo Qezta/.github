@@ -18,7 +18,7 @@ _: {
       permissions.contents = "write";
       steps = [
         {
-          uses = "lowlighter/metrics@latest";
+          uses = "lowlighter/metrics@65836723097537a54cd8eb90f61839426b4266b6"; # v3.34
           "with" = {
             token = "\${{ secrets.METRICS_TOKEN }}";
             committer_token = "\${{ secrets.GITHUB_TOKEN }}";
