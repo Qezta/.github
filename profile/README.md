@@ -1,5 +1,5 @@
 <div align="center">
-<a href="https://qezta.com"><img src="https://qezta.com/qezta.png" alt="Qezta torus logo" width="120" /><sup>™</sup></a>
+<a href="https://qezta.com"><img src="https://qezta.com/qezta.gif" alt="Animated Qezta torus logo" width="120" /><sup>™</sup></a>
 <h1>Qezta</h1>
 <p>Software, infrastructure and developer tools.</p>
 <p><a href="https://qezta.com">Website</a> · <a href="https://www.linkedin.com/company/qezta/">LinkedIn</a> · <a href="mailto:hello@qezta.com">Contact</a></p>
