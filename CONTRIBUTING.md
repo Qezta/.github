@@ -3,6 +3,9 @@
 Thanks for helping. This is the default guide for every
 [Qezta](https://github.com/Qezta) repository that doesn't have its own.
 
+By participating, you agree to follow the
+[Code of Conduct](CODE_OF_CONDUCT.md).
+
 ## Workflow
 
 1. Open an issue first for anything non-trivial, so we can agree on the approach.
@@ -22,6 +25,13 @@ nix flake check -L   # what CI runs
 
 Never hand-edit generated files (workflows rendered from `flake/actions/`,
 `exports/`, lock files); regenerate them.
+
+## Infrastructure
+
+Organization-level infrastructure and repository settings are managed in
+[Qezta/infra](https://github.com/Qezta/infra): the GitHub organization,
+repositories, teams, rulesets, DNS, Vercel and Hugging Face. Propose those
+changes there, not in a product repository.
 
 ## Security
 
