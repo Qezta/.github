@@ -33,4 +33,4 @@ For general enquiries, email [hello@qezta.com](mailto:hello@qezta.com). For proj
 
 The Qezta torus logo, including its animated version, is a trademark of Qezta (OPC) Pvt. Ltd.
 
-© 2025–2026 Qezta (OPC) Pvt. Ltd. All rights reserved.
+© 2025 Qezta (OPC) Pvt. Ltd. All rights reserved.
