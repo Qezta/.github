@@ -1,2 +1,5 @@
+# BEGIN apm generated files: /
+/.claude/rules/project-knowledge.md linguist-generated
+# END apm generated files: /
 ./* linguist-detectable
 ./* -linguist-vendored

@@ -14,3 +14,10 @@ result-*
 
 ## git worktrees kept inside the project directory
 .worktrees/
+
+## Local Microsoft APM outputs
+/AGENTS.md
+/CLAUDE.md
+apm_modules/
+/.apm-local/
+/.claude/rules/project-knowledge.md
