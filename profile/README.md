@@ -1,5 +1,5 @@
 <div align="center">
-<a href="https://qezta.com"><img src="https://qezta.com/qezta.png" alt="Qezta torus logo" width="120" /><sup>™</sup></a>
+<a href="https://qezta.com"><img src="https://raw.githubusercontent.com/Qezta/.github/main/profile/assets/qezta.gif" alt="Animated Qezta torus logo" width="120" /><sup>™</sup></a>
 <h1>Qezta</h1>
 <p>Software, infrastructure and developer tools.</p>
 <p><a href="https://qezta.com">Website</a> · <a href="https://www.linkedin.com/company/qezta/">LinkedIn</a> · <a href="mailto:hello@qezta.com">Contact</a></p>
@@ -45,4 +45,4 @@ For general enquiries, email [hello@qezta.com](mailto:hello@qezta.com). For bugs
 
 The Qezta torus logo, including its animated version, is a trademark of Qezta (OPC) Pvt. Ltd.
 
-© 2025–2026 Qezta (OPC) Pvt. Ltd. All rights reserved.
+© 2025 Qezta (OPC) Pvt. Ltd. All rights reserved.
