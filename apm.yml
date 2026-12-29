@@ -1,0 +1,10 @@
+name: qezta-dot-github
+version: 1.0.0
+description: Organization-wide community health files, templates, reusable workflows, and GitHub profile for Qezta
+author: DivitMittal
+license: LicenseRef-HONCL-1.0
+type: instructions
+targets:
+  - claude
+  - codex
+  - opencode
