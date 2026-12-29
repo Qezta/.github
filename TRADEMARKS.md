@@ -1,7 +1,7 @@
 # Trademarks
 
-The source code in the Qezta repositories is open source under the license in
-each repository. Those licenses cover the code only. They do not give anyone
+The source code in Qezta's public repositories is open source under the license
+in each repository. Those licenses cover the code only. They do not give anyone
 the right to use the Qezta name or logo.
 
 ## Marks
