@@ -1,6 +1,6 @@
 <div align="center">
-<a href="https://qezta.com"><img src="https://raw.githubusercontent.com/Qezta/.github/main/profile/assets/qezta.gif" alt="Animated Qezta torus logo" width="120" /><sup>™</sup></a>
-<h1>Qezta</h1>
+<a href="https://qezta.com"><img src="https://raw.githubusercontent.com/Qezta/.github/main/profile/assets/qezta-banner.webp" alt="Qezta, beside an animated close-up of its torus logo" width="100%" /></a>
+<h1>Qezta<sup>™</sup></h1>
 <p>Software, infrastructure and developer tools.</p>
 <p><a href="https://qezta.com">Website</a> · <a href="https://www.linkedin.com/company/qezta/">LinkedIn</a> · <a href="mailto:hello@qezta.com">Contact</a></p>
 </div>
