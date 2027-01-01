@@ -7,7 +7,7 @@ applyTo: "**"
 
 This is the special organization-level `.github` repository for **Qezta** (`Qezta/.github`).
 
-- `profile/README.md` is rendered on the public GitHub organization page (`https://github.com/Qezta`), along with `profile/assets/qezta.gif` and `github-metrics.svg` (stored on the `metrics` branch).
+- `profile/README.md` is rendered on the public GitHub organization page (`https://github.com/Qezta`), along with `profile/assets/qezta-banner.webp` and `github-metrics.svg` (stored on the `metrics` branch).
 - Root `README.md` documents the `.github` repository itself.
 - Community health files (`CODE_OF_CONDUCT.md`, `CONTRIBUTING.md`, `SECURITY.md`, `TRADEMARKS.md`) and `.github/` templates (`ISSUE_TEMPLATE/*`, `pull_request_template.md`) apply as defaults across Qezta repositories that do not define their own.
 - `LICENSE` (HONCL-1.0) applies to this repository only; GitHub does not inherit licenses across repositories.

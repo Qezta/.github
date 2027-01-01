@@ -6,7 +6,7 @@ Organization-wide community health files, issue and pull request templates, reus
 
 GitHub treats a repository named `.github` specially at the organization level:
 
-- **[`profile/README.md`](profile/README.md)** is rendered as the public overview on the [Qezta GitHub organization page](https://github.com/Qezta) (along with [`profile/assets/qezta.gif`](profile/assets/qezta.gif) and the `github-metrics.svg` generated onto the `metrics` branch).
+- **[`profile/README.md`](profile/README.md)** is rendered as the public overview on the [Qezta GitHub organization page](https://github.com/Qezta) (along with [`profile/assets/qezta-banner.webp`](profile/assets/qezta-banner.webp) and the `github-metrics.svg` generated onto the `metrics` branch).
 - **This root `README.md`** documents the `.github` repository itself—its org-wide defaults, reusable CI workflows, and Nix-based maintenance tooling.
 
 ```text

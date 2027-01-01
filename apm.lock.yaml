@@ -14,8 +14,8 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:58819ea848bfa0e7193d65b1f84ef53b88f113d2aa21d12e80f07943924083b2
+  content_hash: sha256:7d2ecca3cc2f64f31bf247428d0b8b05cb8545f19c26fa144de41a4dbaeb1274
 local_deployed_files:
 - .claude/rules/project-knowledge.md
 local_deployed_file_hashes:
-  .claude/rules/project-knowledge.md: sha256:58819ea848bfa0e7193d65b1f84ef53b88f113d2aa21d12e80f07943924083b2
+  .claude/rules/project-knowledge.md: sha256:7d2ecca3cc2f64f31bf247428d0b8b05cb8545f19c26fa144de41a4dbaeb1274
